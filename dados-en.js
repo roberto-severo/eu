@@ -4,8 +4,8 @@ window.DADOS = {
   nome: "Roberto Severo",
   titulo: "Software architect, author and speaker",
   local: "São Paulo, Brazil",
-  foto: "img/foto.jpg",
-  fundo: "img/fundo.jpg",
+  foto: "foto.jpg",
+  fundo: "fundo.jpg",
   idioma: { texto: "Português", link: "index.html" }, // button back to the Portuguese version
   fundoLivre: 0.578,
   bio: [

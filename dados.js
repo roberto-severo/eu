@@ -4,8 +4,8 @@ window.DADOS = {
   nome: "Roberto Severo",
   titulo: "Arquiteto de software, escritor e palestrante",
   local: "São Paulo, SP",
-  foto: "img/foto.jpg",   // sua foto de rosto (quadrada, ~400px)
-  fundo: "img/fundo.jpg", // imagem de fundo (horizontal, ~2000px de largura)
+  foto: "foto.jpg",   // sua foto de rosto (quadrada, ~400px)
+  fundo: "fundo.jpg", // imagem de fundo (horizontal, ~2000px de largura)
   idioma: { texto: "English", link: "en.html" }, // botão que leva à versão em inglês
   fundoLivre: 0.578,      // até onde vai a área livre da imagem, da esquerda (0 a 1). O box fica centralizado nela.
   bio: [
