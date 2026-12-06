@@ -6,6 +6,7 @@ window.DADOS = {
   local: "São Paulo, SP",
   foto: "img/foto.jpg",   // sua foto de rosto (quadrada, ~400px)
   fundo: "img/fundo.jpg", // imagem de fundo (horizontal, ~2000px de largura)
+  fundoLivre: 0.578,      // até onde vai a área livre da imagem, da esquerda (0 a 1). O box fica centralizado nela.
   bio: [
     "Há mais de 25 anos desenho sistemas que precisam funcionar de verdade. Hoje ajudo empresas a levar inteligência artificial do slide para a produção, sem perder o bom senso pelo caminho.",
     "Escrevo sobre tecnologia, sobre gente e, às vezes, sobre o universo e tudo mais. Gosto de conversas que começam com \"e se...\"."

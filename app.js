@@ -17,6 +17,21 @@
   (d.bio || []).forEach(function (p) { $("bio").appendChild(el("p", null, p)); });
 
   if (d.fundo) $("fundo").style.backgroundImage = "url('" + d.fundo + "')";
+
+  // Centraliza o box na área livre à esquerda do desenho (fundo com "cover" alinhado à direita)
+  if (d.fundo && d.fundoLivre) {
+    var bg = new Image();
+    bg.onload = function () {
+      function ajusta() {
+        var w = window.innerWidth, h = window.innerHeight;
+        var esc = Math.max(w / bg.naturalWidth, h / bg.naturalHeight);
+        var zona = w - (1 - d.fundoLivre) * bg.naturalWidth * esc;
+        document.documentElement.style.setProperty("--zona", Math.round(zona) + "px");
+      }
+      ajusta(); window.addEventListener("resize", ajusta);
+    };
+    bg.src = d.fundo;
+  }
   if (d.foto) { $("avatar").src = d.foto; $("avatar").alt = d.nome || ""; } else { $("avatar").remove(); }
 
   (d.contatos || []).forEach(function (c) {

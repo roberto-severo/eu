@@ -13,9 +13,10 @@ a { color: inherit; }
 
 .fundo { position: fixed; inset: 0; background: #1f3a44 right center / cover no-repeat; z-index: -1; }
 
-.palco { min-height: 100vh; display: flex; justify-content: flex-start; align-items: center; padding: clamp(1rem, 5vw, 4.5rem); }
+.palco { min-height: 100vh; display: flex; justify-content: center; align-items: center;
+         padding: clamp(1rem, 4vh, 3rem) 1rem; padding-right: calc(100% - var(--zona, 55%) + 1rem); }
 
-.cartao { width: min(100%, 40rem); overflow-wrap: anywhere; text-shadow: 0 0 10px rgba(255,255,255,.55); background: var(--vidro); -webkit-backdrop-filter: blur(3px) saturate(1.1); backdrop-filter: blur(3px) saturate(1.1);
+.cartao { width: min(100%, 38rem); overflow-wrap: anywhere; text-shadow: 0 0 10px rgba(255,255,255,.55); background: var(--vidro); -webkit-backdrop-filter: blur(3px) saturate(1.1); backdrop-filter: blur(3px) saturate(1.1);
           border: 1px solid rgba(255,255,255,.6); border-radius: 20px; box-shadow: 0 20px 60px rgba(0,0,0,.25);
           padding: clamp(1.6rem, 4vw, 3rem); }
 
