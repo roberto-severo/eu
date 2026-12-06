@@ -12,10 +12,11 @@ window.DADOS = {
     "For over 25 years I have designed systems that need to actually work. Today I help companies take artificial intelligence from the slide deck into production, without losing common sense along the way.",
     "I write about technology, about people and, sometimes, about the universe and everything. I enjoy conversations that start with \"what if...\"."
   ],
-  botao: { texto: "Get in touch", link: "mailto:roberto@exemplo.com.br" },
+  botao: { texto: "Get in touch", link: "mailto:contato@rsevero.com" },
+  curriculo: { texto: "Résumé", link: "cv_en.html" }, // botão para o currículo
   contatos: [
-    { tipo: "email",    texto: "roberto@exemplo.com.br",           link: "mailto:roberto@exemplo.com.br" },
-    { tipo: "linkedin", texto: "linkedin.com/in/robertosevero",    link: "https://www.linkedin.com/in/robertosevero" },
+    { tipo: "email",    texto: "contato@rsevero.com",           link: "mailto:contato@rsevero.com" },
+    { tipo: "linkedin", texto: "linkedin.com/in/rsevero",    link: "https://www.linkedin.com/in/rsevero" },
     { tipo: "whatsapp", texto: "+55 11 98181-4481",                link: "https://wa.me/5511981814481" }
   ],
   secoes: [

@@ -1,6 +1,6 @@
 # Site do Eu
 
-Página pessoal e profissional do Roberto, publicada em rsevero.com.br/eu.
+Página pessoal e profissional do Roberto, publicada em rsevero.com/eu.
 
 ## Arquivos
 

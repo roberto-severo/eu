@@ -12,10 +12,11 @@ window.DADOS = {
     "Há mais de 25 anos desenho sistemas que precisam funcionar de verdade. Hoje ajudo empresas a levar inteligência artificial do slide para a produção, sem perder o bom senso pelo caminho.",
     "Escrevo sobre tecnologia, sobre gente e, às vezes, sobre o universo e tudo mais. Gosto de conversas que começam com \"e se...\"."
   ],
-  botao: { texto: "Fale comigo", link: "mailto:roberto@exemplo.com.br" },
+  botao: { texto: "Fale comigo", link: "mailto:contato@rsevero.com" },
+  curriculo: { texto: "Currículo", link: "cv_pt.html" }, // botão para o currículo
   contatos: [
-    { tipo: "email",    texto: "roberto@exemplo.com.br",           link: "mailto:roberto@exemplo.com.br" },
-    { tipo: "linkedin", texto: "linkedin.com/in/robertosevero",    link: "https://www.linkedin.com/in/robertosevero" },
+    { tipo: "email",    texto: "contato@rsevero.com",           link: "mailto:contato@rsevero.com" },
+    { tipo: "linkedin", texto: "linkedin.com/in/rsevero",    link: "https://www.linkedin.com/in/rsevero" },
     { tipo: "whatsapp", texto: "+55 11 98181-4481",                link: "https://wa.me/5511981814481" }
   ],
   secoes: [

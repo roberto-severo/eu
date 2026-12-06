@@ -45,6 +45,7 @@
   });
 
   if (d.idioma) { $("idioma").textContent = d.idioma.texto; $("idioma").href = d.idioma.link; } else { $("idioma").remove(); }
+  if (d.curriculo) { $("curriculo").textContent = d.curriculo.texto; $("curriculo").href = d.curriculo.link; } else { $("curriculo").remove(); }
   if (d.botao) { $("botao").textContent = d.botao.texto; $("botao").href = d.botao.link; } else { $("botao").remove(); }
 
   (d.secoes || []).forEach(function (s) {
