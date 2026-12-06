@@ -19,3 +19,7 @@ Suba todos os arquivos para a pasta `/eu` da hospedagem. Todos ficam no mesmo di
 
 - `fundo.jpg`: imagem de fundo (roda-gigante, escolhida pelo Roberto).
 - `foto.jpg`: foto de rosto (quadrada). A atual é uma silhueta provisória.
+
+## Cache
+
+O `index.html` e o `index_en.html` chamam `estilo.css`, `app.js` e `dados*.js` com `?v=0.22` no final. A cada versão nova esse número muda, para o navegador não usar arquivos antigos guardados.
