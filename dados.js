@@ -1,33 +1,35 @@
 // Dados do site. Edite só este arquivo para atualizar o conteúdo.
-// Itens marcados com [PREENCHER] ainda precisam das informações do Roberto.
+// ATENÇÃO: os textos abaixo são FICTÍCIOS, só para aprovar o layout.
 window.DADOS = {
   nome: "Roberto Severo",
-  titulo: "[PREENCHER] Título profissional",
-  local: "[PREENCHER] Cidade, Estado",
-  foto: "img/foto.jpg", // troque pelo arquivo da sua foto (vertical, ~1200px de altura)
+  titulo: "Arquiteto de software, escritor e palestrante",
+  local: "São Paulo, SP",
+  foto: "img/foto.jpg", // troque pela sua foto (vertical, ~1200px de altura)
   bio: [
-    "[PREENCHER] Bio curta, em uma ou duas frases, dizendo quem você é e o que faz.",
-    "[PREENCHER] Um segundo parágrafo opcional, com trajetória, interesses ou o que te move."
+    "Há mais de 25 anos desenho sistemas que precisam funcionar de verdade. Hoje ajudo empresas a levar inteligência artificial do slide para a produção, sem perder o bom senso pelo caminho.",
+    "Escrevo sobre tecnologia, sobre gente e, às vezes, sobre o universo e tudo mais. Gosto de conversas que começam com \"e se...\"."
   ],
-  botao: { texto: "Fale comigo", link: "mailto:[PREENCHER]" },
+  botao: { texto: "Fale comigo", link: "mailto:contato@exemplo.com.br" },
   redes: [
-    { nome: "LinkedIn",  link: "https://www.linkedin.com/in/[PREENCHER]" },
-    { nome: "Instagram", link: "https://www.instagram.com/[PREENCHER]" },
+    { nome: "LinkedIn",  link: "https://www.linkedin.com/" },
+    { nome: "Instagram", link: "https://www.instagram.com/" },
     { nome: "GitHub",    link: "https://github.com/roberto-severo" },
-    { nome: "E-mail",    link: "mailto:[PREENCHER]" }
+    { nome: "E-mail",    link: "mailto:contato@exemplo.com.br" }
   ],
   secoes: [
     {
       titulo: "Livros",
       itens: [
-        { nome: "Da arquitetura ao prompt", detalhe: "[PREENCHER] ano, editora", link: "" },
-        { nome: "Eu, Robô: uma análise atual", detalhe: "[PREENCHER] ano, editora", link: "" }
+        { nome: "Da arquitetura ao prompt", detalhe: "2026 · Editora Exemplo", link: "#" },
+        { nome: "Eu, Robô: uma análise atual", detalhe: "2025 · Editora Exemplo", link: "#" }
       ]
     },
     {
       titulo: "Palestras",
       itens: [
-        { nome: "[PREENCHER] Tema da palestra", detalhe: "[PREENCHER] evento, ano", link: "" }
+        { nome: "IA em produção: o que ninguém conta", detalhe: "Conferência Exemplo · 2026", link: "" },
+        { nome: "Arquitetura para quem não é arquiteto", detalhe: "Meetup Exemplo · 2025", link: "" },
+        { nome: "Asimov tinha razão?", detalhe: "Feira do Livro Exemplo · 2025", link: "" }
       ]
     },
     {
