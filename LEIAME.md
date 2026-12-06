@@ -6,6 +6,7 @@ Página pessoal e profissional do Roberto, publicada em rsevero.com.br/eu.
 
 - `index.html` + `dados.js`: versão em português. Todo o conteúdo (nome, bio, contatos, livros, palestras) fica em `dados.js`.
 - `index_en.html` + `dados-en.js`: versão em inglês, com o conteúdo em `dados-en.js`. Cada versão tem um botão que leva à outra.
+- `cv_pt.html` e `cv_en.html`: currículo resumido em português e em inglês, para enviar a contratantes. Cada um é um arquivo único (foto embutida), com botão para a outra língua e para salvar em PDF.
 - `app.js`: monta a página a partir dos dados.
 - `estilo.css`: o visual.
 - `foto.jpg`: sua foto. Se não existir, a página mostra as iniciais.
