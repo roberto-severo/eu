@@ -4,8 +4,8 @@ Página pessoal e profissional do Roberto, publicada em rsevero.com.br/eu.
 
 ## Arquivos
 
-- `index.html`: a estrutura da página.
-- `dados.js`: **todo o conteúdo** (nome, bio, redes, livros, palestras). Para atualizar o site, edite só este arquivo.
+- `index.html` + `dados.js`: versão em português. Todo o conteúdo (nome, bio, contatos, livros, palestras) fica em `dados.js`.
+- `en.html` + `dados-en.js`: versão em inglês, com o conteúdo em `dados-en.js`. Cada versão tem um botão que leva à outra.
 - `app.js`: monta a página a partir dos dados.
 - `estilo.css`: o visual.
 - `img/foto.jpg`: sua foto. Se não existir, a página mostra as iniciais.

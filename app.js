@@ -44,6 +44,7 @@
     li.appendChild(a); $("contatos").appendChild(li);
   });
 
+  if (d.idioma) { $("idioma").textContent = d.idioma.texto; $("idioma").href = d.idioma.link; } else { $("idioma").remove(); }
   if (d.botao) { $("botao").textContent = d.botao.texto; $("botao").href = d.botao.link; } else { $("botao").remove(); }
 
   (d.secoes || []).forEach(function (s) {
