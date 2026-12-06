@@ -6,7 +6,7 @@ window.DADOS = {
   local: "São Paulo, SP",
   foto: "foto.jpg",   // sua foto de rosto (quadrada, ~400px)
   fundo: "fundo.jpg", // imagem de fundo (horizontal, ~2000px de largura)
-  idioma: { texto: "English", link: "en.html" }, // botão que leva à versão em inglês
+  idioma: { texto: "English", link: "index_en.html" }, // botão que leva à versão em inglês
   fundoLivre: 0.578,      // até onde vai a área livre da imagem, da esquerda (0 a 1). O box fica centralizado nela.
   bio: [
     "Há mais de 25 anos desenho sistemas que precisam funcionar de verdade. Hoje ajudo empresas a levar inteligência artificial do slide para a produção, sem perder o bom senso pelo caminho.",
