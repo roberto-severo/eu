@@ -8,17 +8,20 @@
 <link rel="stylesheet" href="estilo.css">
 </head>
 <body>
-<main class="perfil">
-  <figure class="foto" id="foto" aria-hidden="true"><span id="iniciais"></span></figure>
+<div class="fundo" id="fundo" aria-hidden="true"></div>
+<main class="palco">
   <section class="cartao">
-    <p class="local" id="local"></p>
-    <h1 id="nome"></h1>
-    <p class="titulo" id="titulo"></p>
+    <header class="topo">
+      <img class="avatar" id="avatar" alt="">
+      <div>
+        <p class="local" id="local"></p>
+        <h1 id="nome"></h1>
+        <p class="titulo" id="titulo"></p>
+      </div>
+    </header>
     <div class="bio" id="bio"></div>
-    <div class="acoes">
-      <a class="botao" id="botao"></a>
-      <ul class="redes" id="redes"></ul>
-    </div>
+    <ul class="contatos" id="contatos"></ul>
+    <a class="botao" id="botao"></a>
     <div id="secoes"></div>
     <footer>rsevero.com.br/eu</footer>
   </section>

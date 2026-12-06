@@ -13,3 +13,8 @@ Página pessoal e profissional do Roberto, publicada em rsevero.com.br/eu.
 ## Publicar
 
 Suba todos os arquivos (mantendo a pasta `img/`) para a pasta `/eu` da hospedagem. Não há banco de dados, e os caminhos são relativos, então funciona em qualquer pasta. Para ver no computador, basta abrir o `index.html` no navegador.
+
+## Imagens
+
+- `img/fundo.jpg`: imagem de fundo. A atual é provisória: *Black Cañon, Colorado River* (1871), de Timothy O'Sullivan, em domínio público.
+- `img/foto.jpg`: foto de rosto (quadrada). A atual é uma silhueta provisória.

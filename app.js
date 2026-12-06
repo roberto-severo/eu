@@ -2,6 +2,13 @@
   var d = window.DADOS || {};
   function el(tag, cls, txt) { var e = document.createElement(tag); if (cls) e.className = cls; if (txt != null) e.textContent = txt; return e; }
   function $(id) { return document.getElementById(id); }
+  var ICONES = {
+    email: '<svg viewBox="0 0 24 24"><path d="M3 5h18v14H3z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="m3 6 9 7 9-7" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>',
+    linkedin: '<svg viewBox="0 0 24 24"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.06c.53-1 1.83-2.06 3.77-2.06 4.03 0 4.77 2.65 4.77 6.1V21h-4v-5.1c0-1.22-.02-2.79-1.7-2.79-1.7 0-1.96 1.33-1.96 2.7V21h-4z"/></svg>',
+    github: '<svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.89 1.53 2.34 1.09 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.6 9.6 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"/></svg>',
+    instagram: '<svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="17.5" cy="6.5" r="1.1" fill="currentColor"/></svg>',
+    site: '<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M3 12h18M12 3c3 3.2 3 14.8 0 18M12 3c-3 3.2-3 14.8 0 18" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>'
+  };
 
   document.title = d.nome || document.title;
   $("nome").textContent = d.nome || "";
@@ -9,22 +16,19 @@
   $("local").textContent = d.local || "";
   (d.bio || []).forEach(function (p) { $("bio").appendChild(el("p", null, p)); });
 
-  // Foto: se o arquivo não existir, mostra as iniciais
-  var foto = $("foto");
-  $("iniciais").textContent = (d.nome || "").split(" ").map(function (s) { return s[0]; }).slice(0, 2).join("");
-  if (d.foto) {
-    var img = new Image();
-    img.onload = function () { foto.style.backgroundImage = "url('" + d.foto + "')"; foto.classList.add("com-foto"); };
-    img.src = d.foto;
-  }
+  if (d.fundo) $("fundo").style.backgroundImage = "url('" + d.fundo + "')";
+  if (d.foto) { $("avatar").src = d.foto; $("avatar").alt = d.nome || ""; } else { $("avatar").remove(); }
 
-  if (d.botao) { $("botao").textContent = d.botao.texto; $("botao").href = d.botao.link; }
-
-  (d.redes || []).forEach(function (r) {
-    var li = el("li"), a = el("a", null, r.nome);
-    a.href = r.link; a.target = "_blank"; a.rel = "noopener";
-    li.appendChild(a); $("redes").appendChild(li);
+  (d.contatos || []).forEach(function (c) {
+    var li = el("li"), a = el("a");
+    a.href = c.link;
+    if (!/^mailto:/.test(c.link)) { a.target = "_blank"; a.rel = "noopener"; }
+    a.innerHTML = '<span class="icone">' + (ICONES[c.tipo] || ICONES.site) + '</span>';
+    a.appendChild(el("span", null, c.texto));
+    li.appendChild(a); $("contatos").appendChild(li);
   });
+
+  if (d.botao) { $("botao").textContent = d.botao.texto; $("botao").href = d.botao.link; } else { $("botao").remove(); }
 
   (d.secoes || []).forEach(function (s) {
     var sec = el("section", "secao");
