@@ -3,7 +3,7 @@
   --suave: #5f584f;
   --linha: rgba(29, 27, 24, .14);
   --acento: #a8481f;
-  --vidro: rgba(255, 255, 255, .78);
+  --vidro: rgba(255, 255, 255, .55);
   --serifa: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
   --sem: -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
 }
@@ -15,7 +15,7 @@ a { color: inherit; }
 
 .palco { min-height: 100vh; display: flex; justify-content: flex-start; align-items: center; padding: clamp(1rem, 5vw, 4.5rem); }
 
-.cartao { width: min(100%, 38rem); background: var(--vidro); -webkit-backdrop-filter: blur(14px) saturate(1.1); backdrop-filter: blur(14px) saturate(1.1);
+.cartao { width: min(100%, 38rem); background: var(--vidro); -webkit-backdrop-filter: blur(3px) saturate(1.1); backdrop-filter: blur(3px) saturate(1.1);
           border: 1px solid rgba(255,255,255,.6); border-radius: 20px; box-shadow: 0 20px 60px rgba(0,0,0,.25);
           padding: clamp(1.6rem, 4vw, 3rem); }
 
