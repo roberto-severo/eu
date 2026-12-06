@@ -6,7 +6,6 @@ window.DADOS = {
   local: "São Paulo, SP",
   foto: "img/foto.jpg",   // sua foto de rosto (quadrada, ~400px)
   fundo: "img/fundo.jpg", // imagem de fundo (horizontal, ~2000px de largura)
-  // Fundo provisório: Timothy O'Sullivan, Black Cañon, Colorado River (1871), domínio público.
   bio: [
     "Há mais de 25 anos desenho sistemas que precisam funcionar de verdade. Hoje ajudo empresas a levar inteligência artificial do slide para a produção, sem perder o bom senso pelo caminho.",
     "Escrevo sobre tecnologia, sobre gente e, às vezes, sobre o universo e tudo mais. Gosto de conversas que começam com \"e se...\"."

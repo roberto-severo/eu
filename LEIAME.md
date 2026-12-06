@@ -16,5 +16,5 @@ Suba todos os arquivos (mantendo a pasta `img/`) para a pasta `/eu` da hospedage
 
 ## Imagens
 
-- `img/fundo.jpg`: imagem de fundo. A atual é provisória: *Black Cañon, Colorado River* (1871), de Timothy O'Sullivan, em domínio público.
+- `img/fundo.jpg`: imagem de fundo (roda-gigante, escolhida pelo Roberto).
 - `img/foto.jpg`: foto de rosto (quadrada). A atual é uma silhueta provisória.
