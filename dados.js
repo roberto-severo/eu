@@ -15,7 +15,7 @@ window.DADOS = {
   contatos: [
     { tipo: "email",    texto: "roberto@exemplo.com.br",           link: "mailto:roberto@exemplo.com.br" },
     { tipo: "linkedin", texto: "linkedin.com/in/robertosevero",    link: "https://www.linkedin.com/in/robertosevero" },
-    { tipo: "github",   texto: "github.com/roberto-severo",        link: "https://github.com/roberto-severo" }
+    { tipo: "whatsapp", texto: "+55 11 98181-4481",                link: "https://wa.me/5511981814481" }
   ],
   secoes: [
     {
