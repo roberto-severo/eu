@@ -12,7 +12,6 @@ window.DADOS = {
     "For over 25 years I have designed systems that need to actually work. Today I help companies take artificial intelligence from the slide deck into production, without losing common sense along the way.",
     "I write about technology, about people and, sometimes, about the universe and everything. I enjoy conversations that start with \"what if...\"."
   ],
-  botao: { texto: "Get in touch", link: "mailto:contato@rsevero.com" },
   curriculo: { texto: "Résumé", link: "cv_en.html" }, // botão para o currículo
   contatos: [
     { tipo: "email",    texto: "contato@rsevero.com",           link: "mailto:contato@rsevero.com" },

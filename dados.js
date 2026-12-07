@@ -12,7 +12,6 @@ window.DADOS = {
     "Há mais de 25 anos desenho sistemas que precisam funcionar de verdade. Hoje ajudo empresas a levar inteligência artificial do slide para a produção, sem perder o bom senso pelo caminho.",
     "Escrevo sobre tecnologia, sobre gente e, às vezes, sobre o universo e tudo mais. Gosto de conversas que começam com \"e se...\"."
   ],
-  botao: { texto: "Fale comigo", link: "mailto:contato@rsevero.com" },
   curriculo: { texto: "Currículo", link: "cv_pt.html" }, // botão para o currículo
   contatos: [
     { tipo: "email",    texto: "contato@rsevero.com",           link: "mailto:contato@rsevero.com" },
