@@ -10,7 +10,7 @@ window.DADOS = {
   fundoLivre: 0.578,      // até onde vai a área livre da imagem, da esquerda (0 a 1). O box fica centralizado nela.
   bio: [
     "Arquiteto corporativo de carteirinha (certificado TOGAF®) e defensor convicto dos padrões abertos: acredito que o futuro está em padrões criados a partir das necessidades do mercado, que envelhecem menos e ajudam as empresas a ligar a estratégia à execução.",
-    "Desde 2012 represento o The Open Group, a casa do TOGAF®, do ArchiMate® e até do UNIX®, no Brasil, na Colômbia e no Peru. Dou aulas, faço palestras em vários países e, nas horas vagas, escrevo sobre o universo e tudo mais. Gosto de conversas que começam com \"e se...\"."
+    "Desde 2012 represento o The Open Group, a casa do TOGAF®, do ArchiMate® e até do UNIX®, no Brasil, na Colômbia e no Peru. Dou aulas, faço palestras em vários países e, nas horas vagas, escrevo sobre o universo e tudo mais. Gosto de conversas que começam com\u00a0\"e\u00a0se...\"."
   ],
   curriculo: { texto: "Currículo", link: "cv_pt.html" }, // botão para o currículo
   contatos: [

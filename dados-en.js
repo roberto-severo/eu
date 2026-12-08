@@ -10,7 +10,7 @@ window.DADOS = {
   fundoLivre: 0.578,
   bio: [
     "A card-carrying enterprise architect (TOGAF® certified) and a firm believer in open standards: I think the future belongs to standards built from real market needs, which age better and help companies connect strategy to execution.",
-    "Since 2012 I have represented The Open Group, home of TOGAF®, ArchiMate® and even UNIX®, in Brazil, Colombia and Peru. I teach, give talks in several countries and, in my spare time, write about the universe and everything. I enjoy conversations that start with \"what if...\"."
+    "Since 2012 I have represented The Open Group, home of TOGAF®, ArchiMate® and even UNIX®, in Brazil, Colombia and Peru. I teach, give talks in several countries and, in my spare time, write about the universe and everything. I enjoy conversations that start with\u00a0\"what\u00a0if...\"."
   ],
   curriculo: { texto: "Résumé", link: "cv_en.html" }, // botão para o currículo
   contatos: [
