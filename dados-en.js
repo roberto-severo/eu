@@ -35,6 +35,14 @@ window.DADOS = {
       ]
     },
     {
+      titulo: "Selected talks",
+      itens: [
+        { nome: "Enterprise Architecture: how to initiate this journey", detalhe: "London · 2010", link: "" },
+        { nome: "Strategy in the Clouds (Cloud Computing)", detalhe: "San Francisco · 2011", link: "" },
+        { nome: "The Role of an Architect", detalhe: "Bradesco · São Paulo · 2026", link: "" }
+      ]
+    },
+    {
       titulo: "I also write",
       itens: [
         { nome: "O Universo e Tudo Mais", detalhe: "Short-story blog (in Portuguese)", link: "https://roberto-severo.github.io/Blog---O-Universo-e-Tudo-Mais/" }
