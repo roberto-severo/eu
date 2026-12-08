@@ -9,8 +9,8 @@ window.DADOS = {
   idioma: { texto: "Português", link: "index.html" }, // button back to the Portuguese version
   fundoLivre: 0.578,
   bio: [
-    "For over 25 years I have designed systems that need to actually work. Today I help companies take artificial intelligence from the slide deck into production, without losing common sense along the way.",
-    "I write about technology, about people and, sometimes, about the universe and everything. I enjoy conversations that start with \"what if...\"."
+    "A card-carrying enterprise architect (TOGAF® certified) and a firm believer in open standards: I think the future belongs to standards built from real market needs, which age better and help companies connect strategy to execution.",
+    "Since 2012 I have represented The Open Group, home of TOGAF®, ArchiMate® and even UNIX®, in Brazil, Colombia and Peru. I teach, give talks in several countries and, in my spare time, write about the universe and everything. I enjoy conversations that start with \"what if...\"."
   ],
   curriculo: { texto: "Résumé", link: "cv_en.html" }, // botão para o currículo
   contatos: [
@@ -23,7 +23,8 @@ window.DADOS = {
       titulo: "Summary",
       texto: [
         "Enterprise architect with 25+ years in technology. I help organizations turn technology, and now generative AI, into real business results through structured architecture, open standards and strong governance.",
-        "For 14 years I have led The Open Group's operations in Brazil, Colombia and Peru, bringing TOGAF®, ArchiMate® and other open standards to industry, government and academia. I founded and have chaired AEA Brazil (Association of Enterprise Architects) since 2010, and I teach Enterprise Architecture at FIAP."
+        "Since 2012 I have led The Open Group's operations in Brazil, Colombia and Peru, bringing TOGAF®, ArchiMate®, O-PAS™ and OSDU™ to industry, government and academia. Since 2010 I have been the founder and chair of AEA Brazil, the Brazilian chapter of the Association of Enterprise Architects.",
+        "I taught Enterprise Architecture at PUC-SP, in the Business Process Management program (2011–2014), and today I teach Enterprise Architecture in FIAP's graduate programs. TOGAF® and PMP certified."
       ]
     },
     {
@@ -38,7 +39,7 @@ window.DADOS = {
       titulo: "Selected talks",
       itens: [
         { nome: "Enterprise Architecture: how to initiate this journey", detalhe: "London · 2010", link: "" },
-        { nome: "Strategy in the Clouds (Cloud Computing)", detalhe: "San Francisco · 2011", link: "" },
+        { nome: "Taking Strategy to the Clouds", detalhe: "San Francisco · 2011", link: "" },
         { nome: "The Role of an Architect", detalhe: "Bradesco · São Paulo · 2026", link: "" }
       ]
     },

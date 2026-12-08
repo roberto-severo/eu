@@ -9,8 +9,8 @@ window.DADOS = {
   idioma: { texto: "English", link: "index_en.html" }, // botão que leva à versão em inglês
   fundoLivre: 0.578,      // até onde vai a área livre da imagem, da esquerda (0 a 1). O box fica centralizado nela.
   bio: [
-    "Há mais de 25 anos desenho sistemas que precisam funcionar de verdade. Hoje ajudo empresas a levar inteligência artificial do slide para a produção, sem perder o bom senso pelo caminho.",
-    "Escrevo sobre tecnologia, sobre gente e, às vezes, sobre o universo e tudo mais. Gosto de conversas que começam com \"e se...\"."
+    "Arquiteto corporativo de carteirinha (certificado TOGAF®) e defensor convicto dos padrões abertos: acredito que o futuro está em padrões criados a partir das necessidades do mercado, que envelhecem menos e ajudam as empresas a ligar a estratégia à execução.",
+    "Desde 2012 represento o The Open Group, a casa do TOGAF®, do ArchiMate® e até do UNIX®, no Brasil, na Colômbia e no Peru. Dou aulas, faço palestras em vários países e, nas horas vagas, escrevo sobre o universo e tudo mais. Gosto de conversas que começam com \"e se...\"."
   ],
   curriculo: { texto: "Currículo", link: "cv_pt.html" }, // botão para o currículo
   contatos: [
@@ -22,8 +22,9 @@ window.DADOS = {
     {
       titulo: "Resumo",
       texto: [
-        "Arquiteto corporativo com mais de 25 anos em tecnologia, ajudo organizações a transformar tecnologia, e agora IA generativa, em resultado de negócio, com arquitetura estruturada, padrões abertos e governança sólida.",
-        "Há 14 anos lidero a operação do The Open Group no Brasil, na Colômbia e no Peru, levando TOGAF®, ArchiMate® e outros padrões abertos à indústria, ao governo e à academia. Fundei e presido a AEA Brasil (Associação de Arquitetos Corporativos) desde 2010 e sou professor de Arquitetura Corporativa na FIAP."
+        "Arquiteto corporativo com mais de 25 anos em tecnologia. Ajudo organizações a transformar tecnologia, e agora IA generativa, em resultado de negócio, com arquitetura estruturada, padrões abertos e governança sólida.",
+        "Desde 2012 lidero a operação do The Open Group no Brasil, na Colômbia e no Peru, levando TOGAF®, ArchiMate®, O-PAS™ e OSDU™ à indústria, ao governo e à academia. Desde 2010 sou fundador e presidente da AEA Brasil, o capítulo brasileiro da Association of Enterprise Architects.",
+        "Na docência, ministrei aulas de Arquitetura Corporativa na PUC-SP, no curso de Gestão por Processos (2011–2014), e hoje sou professor de Arquitetura Corporativa na pós-graduação da FIAP. Sou certificado TOGAF® e PMP."
       ]
     },
     {
@@ -38,7 +39,7 @@ window.DADOS = {
       titulo: "Algumas palestras",
       itens: [
         { nome: "Enterprise Architecture: how to initiate this journey", detalhe: "Londres · 2010", link: "" },
-        { nome: "Strategy in the Clouds (Cloud Computing)", detalhe: "São Francisco · 2011", link: "" },
+        { nome: "Taking Strategy to the Clouds", detalhe: "São Francisco · 2011", link: "" },
         { nome: "The Role of an Architect", detalhe: "Bradesco · São Paulo · 2026", link: "" }
       ]
     },
