@@ -2,7 +2,7 @@
 // ATENÇÃO: os textos abaixo são FICTÍCIOS, só para aprovar o layout.
 window.DADOS = {
   nome: "Roberto Severo",
-  titulo: "Arquiteto de software, escritor e palestrante",
+  titulo: "Arquiteto Corporativo, Business Developer, escritor e palestrante",
   local: "São Paulo, SP",
   foto: "foto.jpg",   // sua foto de rosto (quadrada, ~400px)
   fundo: "fundo.jpg", // imagem de fundo (horizontal, ~2000px de largura)
@@ -20,18 +20,18 @@ window.DADOS = {
   ],
   secoes: [
     {
-      titulo: "Livros",
-      itens: [
-        { nome: "Da arquitetura ao prompt", detalhe: "2026 · Editora Exemplo", link: "#" },
-        { nome: "Eu, Robô: uma análise atual", detalhe: "2025 · Editora Exemplo", link: "#" }
+      titulo: "Resumo",
+      texto: [
+        "Arquiteto corporativo com mais de 25 anos em tecnologia, ajudo organizações a transformar tecnologia, e agora IA generativa, em resultado de negócio, com arquitetura estruturada, padrões abertos e governança sólida.",
+        "Há 14 anos lidero a operação do The Open Group no Brasil, na Colômbia e no Peru, levando TOGAF®, ArchiMate® e outros padrões abertos à indústria, ao governo e à academia. Fundei e presido a AEA Brasil (Associação de Arquitetos Corporativos) desde 2010 e sou professor de Arquitetura Corporativa na FIAP."
       ]
     },
     {
-      titulo: "Palestras",
+      titulo: "Livros",
       itens: [
-        { nome: "IA em produção: o que ninguém conta", detalhe: "Conferência Exemplo · 2026", link: "" },
-        { nome: "Arquitetura para quem não é arquiteto", detalhe: "Meetup Exemplo · 2025", link: "" },
-        { nome: "Asimov tinha razão?", detalhe: "Feira do Livro Exemplo · 2025", link: "" }
+        { nome: "Da arquitetura ao prompt", detalhe: "Trabalho em progresso", link: "" },
+        { nome: "Eu, Robô: uma análise atual", detalhe: "Trabalho em progresso", link: "" },
+        { nome: "Editor VI: Guia do Usuário", detalhe: "2002 · Novatec Editora", link: "" }
       ]
     },
     {

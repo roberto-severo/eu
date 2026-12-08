@@ -27,6 +27,7 @@
         var w = window.innerWidth, h = window.innerHeight;
         var esc = Math.max(w / bg.naturalWidth, h / bg.naturalHeight);
         var zona = w - (1 - d.fundoLivre) * bg.naturalWidth * esc;
+        zona = Math.max(zona, Math.min(w, 620)); // janelas muito altas: nunca espremer o box
         document.documentElement.style.setProperty("--zona", Math.round(zona) + "px");
       }
       ajusta(); window.addEventListener("resize", ajusta);
@@ -51,6 +52,8 @@
   (d.secoes || []).forEach(function (s) {
     var sec = el("section", "secao");
     sec.appendChild(el("h2", null, s.titulo));
+    (s.texto || []).forEach(function (t) { sec.appendChild(el("p", "secao-texto", t)); });
+    if (!s.itens) { $("secoes").appendChild(sec); return; }
     var ul = el("ul");
     (s.itens || []).forEach(function (i) {
       var li = el("li");

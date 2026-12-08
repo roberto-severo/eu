@@ -2,7 +2,7 @@
 // NOTE: the texts below are PLACEHOLDERS, only to approve the layout.
 window.DADOS = {
   nome: "Roberto Severo",
-  titulo: "Software architect, author and speaker",
+  titulo: "Enterprise Architect, Business Developer, author and speaker",
   local: "São Paulo, Brazil",
   foto: "foto.jpg",
   fundo: "fundo.jpg",
@@ -20,18 +20,18 @@ window.DADOS = {
   ],
   secoes: [
     {
-      titulo: "Books",
-      itens: [
-        { nome: "Da arquitetura ao prompt", detalhe: "2026 · Sample Publisher (in Portuguese)", link: "#" },
-        { nome: "Eu, Robô: uma análise atual", detalhe: "2025 · Sample Publisher (in Portuguese)", link: "#" }
+      titulo: "Summary",
+      texto: [
+        "Enterprise architect with 25+ years in technology. I help organizations turn technology, and now generative AI, into real business results through structured architecture, open standards and strong governance.",
+        "For 14 years I have led The Open Group's operations in Brazil, Colombia and Peru, bringing TOGAF®, ArchiMate® and other open standards to industry, government and academia. I founded and have chaired AEA Brazil (Association of Enterprise Architects) since 2010, and I teach Enterprise Architecture at FIAP."
       ]
     },
     {
-      titulo: "Talks",
+      titulo: "Books",
       itens: [
-        { nome: "AI in production: what nobody tells you", detalhe: "Sample Conference · 2026", link: "" },
-        { nome: "Architecture for non-architects", detalhe: "Sample Meetup · 2025", link: "" },
-        { nome: "Was Asimov right?", detalhe: "Sample Book Fair · 2025", link: "" }
+        { nome: "Da arquitetura ao prompt", detalhe: "Work in progress (in Portuguese)", link: "" },
+        { nome: "Eu, Robô: uma análise atual", detalhe: "Work in progress (in Portuguese)", link: "" },
+        { nome: "Editor VI: Guia do Usuário", detalhe: "2002 · Novatec Editora (in Portuguese)", link: "" }
       ]
     },
     {

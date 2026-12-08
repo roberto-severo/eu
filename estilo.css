@@ -50,6 +50,8 @@ h1 { font-family: var(--serifa); font-weight: 700; font-size: clamp(2.1rem, 4.2v
 .secao { border-top: 1px solid var(--linha); padding: 1.1rem 0; }
 .secao h2 { font-size: .95rem; letter-spacing: .14em; text-transform: uppercase; color: var(--suave); font-weight: 800; margin-bottom: .5rem; }
 .secao ul { list-style: none; }
+.secao-texto { font-size: 1.15rem; font-weight: 600; line-height: 1.55; }
+.secao-texto + .secao-texto { margin-top: .7rem; }
 .secao li { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .1rem 1rem; padding: .3rem 0; }
 .item-nome { font-family: var(--serifa); font-size: 1.38rem; font-weight: 700; text-decoration: none; }
 a.item-nome:hover { color: var(--acento); }
