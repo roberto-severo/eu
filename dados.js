@@ -6,7 +6,10 @@ window.DADOS = {
   local: "São Paulo, SP",
   foto: "foto.jpg",   // sua foto de rosto (quadrada, ~400px)
   fundo: "fundo.jpg", // imagem de fundo (horizontal, ~2000px de largura)
-  idioma: { texto: "English", link: "index_en.html" }, // botão que leva à versão em inglês
+  idiomas: [ // botões de idioma no topo
+    { texto: "English", link: "index_en.html" },
+    { texto: "Español", link: "index_es.html" }
+  ],
   fundoLivre: 0.578,      // até onde vai a área livre da imagem, da esquerda (0 a 1). O box fica centralizado nela.
   bio: [
     "Arquiteto corporativo de carteirinha (certificado TOGAF®) e defensor convicto dos padrões abertos: acredito que o futuro está em padrões criados a partir das necessidades do mercado, que envelhecem menos e ajudam as empresas a ligar a estratégia à execução.",

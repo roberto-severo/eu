@@ -45,7 +45,9 @@
     li.appendChild(a); $("contatos").appendChild(li);
   });
 
-  if (d.idioma) { $("idioma").textContent = d.idioma.texto; $("idioma").href = d.idioma.link; } else { $("idioma").remove(); }
+  var idiomas = d.idiomas || (d.idioma ? [d.idioma] : []);
+  idiomas.forEach(function (i) { var b = el("a", "idioma", i.texto); b.href = i.link; $("idiomas").appendChild(b); });
+  if (!idiomas.length) $("idiomas").remove();
   if (d.curriculo) { $("curriculo").textContent = d.curriculo.texto; $("curriculo").href = d.curriculo.link; } else { $("curriculo").remove(); }
   if (d.botao) { $("botao").textContent = d.botao.texto; $("botao").href = d.botao.link; } else { $("botao").remove(); }
 

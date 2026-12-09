@@ -6,7 +6,10 @@ window.DADOS = {
   local: "São Paulo, Brazil",
   foto: "foto.jpg",
   fundo: "fundo.jpg",
-  idioma: { texto: "Português", link: "index.html" }, // button back to the Portuguese version
+  idiomas: [ // botões de idioma no topo
+    { texto: "Português", link: "index.html" },
+    { texto: "Español", link: "index_es.html" }
+  ],
   fundoLivre: 0.578,
   bio: [
     "A card-carrying enterprise architect (TOGAF® certified) and a firm believer in open standards: I think the future belongs to standards built from real market needs, which age better and help companies connect strategy to execution.",

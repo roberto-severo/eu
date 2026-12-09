@@ -5,8 +5,9 @@ Página pessoal e profissional do Roberto, publicada em rsevero.com/eu.
 ## Arquivos
 
 - `index.html` + `dados.js`: versão em português. Todo o conteúdo (nome, bio, contatos, livros, palestras) fica em `dados.js`.
-- `index_en.html` + `dados-en.js`: versão em inglês, com o conteúdo em `dados-en.js`. Cada versão tem um botão que leva à outra.
-- `cv_pt.html` e `cv_en.html`: currículo resumido em português e em inglês, para enviar a contratantes. Cada um é um arquivo único (foto embutida), com botão para a outra língua e para salvar em PDF.
+- `index_en.html` + `dados-en.js`: versão em inglês, com o conteúdo em `dados-en.js`.
+- `index_es.html` + `dados-es.js`: versão em espanhol, com o conteúdo em `dados-es.js`. Cada versão tem botões no topo que levam às outras duas.
+- `cv_pt.html`, `cv_en.html` e `cv_es.html`: currículo resumido em português, inglês e espanhol, para enviar a contratantes. Cada um é um arquivo único (foto embutida), com botões para as outras línguas e para salvar em PDF.
 - `app.js`: monta a página a partir dos dados.
 - `estilo.css`: o visual.
 - `foto.jpg`: sua foto. Se não existir, a página mostra as iniciais.
@@ -22,4 +23,4 @@ Suba todos os arquivos para a pasta `/eu` da hospedagem. Todos ficam no mesmo di
 
 ## Cache
 
-O `index.html` e o `index_en.html` chamam `estilo.css`, `app.js` e `dados*.js` com `?v=0.29` no final. A cada versão nova esse número muda, para o navegador não usar arquivos antigos guardados.
+O `index.html`, o `index_en.html` e o `index_es.html` chamam `estilo.css`, `app.js` e `dados*.js` com `?v=0.30` no final. A cada versão nova esse número muda, para o navegador não usar arquivos antigos guardados.
