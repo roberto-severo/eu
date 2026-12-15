@@ -11,6 +11,19 @@
     site: '<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M3 12h18M12 3c3 3.2 3 14.8 0 18M12 3c-3 3.2-3 14.8 0 18" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>'
   };
 
+  // Ícones dos crachás (traço branco sobre círculo na cor do cordão)
+  var ICONES_CRACHA = {
+    codigo: '<path d="M3 5h18v14H3z"/><path d="m7 10 3 2-3 2M12 15h5"/>',
+    banco: '<path d="M3 9 12 4l9 5M5 9v9M9.5 9v9M14.5 9v9M19 9v9M3 20h18"/>',
+    cartao: '<rect x="2.5" y="5.5" width="19" height="13" rx="2"/><path d="M2.5 10h19M6 15h4"/>',
+    pagamento: '<rect x="6" y="2.5" width="12" height="19" rx="2"/><path d="M8.5 6h7v4h-7zM9 14h.01M12 14h.01M15 14h.01M9 17h.01M12 17h.01M15 17h.01"/>',
+    comunidade: '<circle cx="12" cy="7.5" r="3"/><circle cx="5" cy="10" r="2.2"/><circle cx="19" cy="10" r="2.2"/><path d="M6.5 20a5.5 5.5 0 0 1 11 0M1.5 18.5a3.6 3.6 0 0 1 5-3.3M22.5 18.5a3.6 3.6 0 0 0-5-3.3"/>',
+    formatura: '<path d="M2 9.5 12 5l10 4.5L12 14z"/><path d="M6 11.5V16c3 2.5 9 2.5 12 0v-4.5M22 9.5V15"/>',
+    nuvem: '<path d="M7 18h10.5a4 4 0 0 0 .6-7.95A6 6 0 0 0 6.6 9.2 4.5 4.5 0 0 0 7 18z"/>',
+    globo: '<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.2 3 14.8 0 18M12 3c-3 3.2-3 14.8 0 18"/>',
+    aula: '<rect x="3" y="3.5" width="18" height="12" rx="1"/><path d="M12 15.5V20M8 20.5h8M6.5 12l3.5-3.5 3 2.5 4.5-4.5"/>'
+  };
+
   document.title = d.nome || document.title;
   $("nome").textContent = d.nome || "";
   $("titulo").textContent = d.titulo || "";
@@ -63,7 +76,9 @@
         k.style.setProperty("--cor", c.cor || "#1d1b18");
         k.appendChild(el("span", "cordao"));
         k.appendChild(el("span", "cracha-empresa", c.empresa));
-        if (d.foto) { var im = el("img", "cracha-foto"); im.src = d.foto; im.alt = ""; im.loading = "lazy"; k.appendChild(im); }
+        var ic = el("span", "cracha-icone");
+        ic.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true">' + (ICONES_CRACHA[c.icone] || ICONES_CRACHA.globo) + '</svg>';
+        k.appendChild(ic);
         var cap = el("figcaption");
         cap.appendChild(el("span", "cracha-cargo", c.cargo));
         cap.appendChild(el("span", "cracha-periodo", c.periodo));

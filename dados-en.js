@@ -33,16 +33,16 @@ window.DADOS = {
     {
       titulo: "Career",
       subtitulo: "26 years in technology and enterprise architecture",
-      crachas: [ // em ordem cronológica; cor = cor do cordão
-        { empresa: "Conectiva", cargo: "Systems Analyst", periodo: "2000–2001", cor: "#2f6fb3" },
-        { empresa: "Unibanco", cargo: "Technical Architect", periodo: "2002–2005", cor: "#c0392b" },
-        { empresa: "Orbitall", cargo: "Systems Architect", periodo: "2005–2008", cor: "#e08a1e" },
-        { empresa: "Cielo", cargo: "IT Architecture Coordinator", periodo: "2008–2011", cor: "#1f9e89" },
-        { empresa: "AEA Brasil", cargo: "Founder and President", periodo: "2010 – present", cor: "#7b4bb8" },
-        { empresa: "PUC-SP", cargo: "Enterprise Architecture Professor", periodo: "2011–2014", cor: "#d4458f" },
-        { empresa: "TIM Intelig", cargo: "Cloud Architecture Manager", periodo: "2011–2013", cor: "#3a8f3a" },
-        { empresa: "The Open Group", cargo: "Country Manager Brazil, Colombia and Peru", periodo: "2012 – present", cor: "#b8912f" },
-        { empresa: "FIAP", cargo: "Enterprise Architecture Professor", periodo: "2022 – present", cor: "#2a4d8f" }
+      crachas: [ // em ordem cronológica; cor = cor do cordão; icone = desenho no lugar da foto (ver app.js)
+        { empresa: "Conectiva", cargo: "Systems Analyst", periodo: "2000–2001", cor: "#2f6fb3", icone: "codigo" },
+        { empresa: "Unibanco", cargo: "Technical Architect", periodo: "2002–2005", cor: "#c0392b", icone: "banco" },
+        { empresa: "Orbitall", cargo: "Systems Architect", periodo: "2005–2008", cor: "#e08a1e", icone: "cartao" },
+        { empresa: "Cielo", cargo: "IT Architecture Coordinator", periodo: "2008–2011", cor: "#1f9e89", icone: "pagamento" },
+        { empresa: "AEA Brasil", cargo: "Founder and President", periodo: "2010 – present", cor: "#7b4bb8", icone: "comunidade" },
+        { empresa: "PUC-SP", cargo: "Enterprise Architecture Professor", periodo: "2011–2014", cor: "#d4458f", icone: "formatura" },
+        { empresa: "TIM Intelig", cargo: "Cloud Architecture Manager", periodo: "2011–2013", cor: "#3a8f3a", icone: "nuvem" },
+        { empresa: "The Open Group", cargo: "Country Manager Brazil, Colombia and Peru", periodo: "2012 – present", cor: "#b8912f", icone: "globo" },
+        { empresa: "FIAP", cargo: "Enterprise Architecture Professor", periodo: "2022 – present", cor: "#2a4d8f", icone: "aula" }
       ]
     },
     {
