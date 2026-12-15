@@ -31,21 +31,6 @@ window.DADOS = {
       ]
     },
     {
-      titulo: "Trajetória",
-      subtitulo: "26 anos em tecnologia e arquitetura corporativa",
-      crachas: [ // em ordem cronológica; cor = cor do cordão; icone = desenho no lugar da foto (ver app.js)
-        { empresa: "Conectiva", cargo: "Analista de Sistemas", periodo: "2000–2001", cor: "#2f6fb3", icone: "codigo" },
-        { empresa: "Unibanco", cargo: "Arquiteto Técnico", periodo: "2002–2005", cor: "#c0392b", icone: "banco" },
-        { empresa: "Orbitall", cargo: "Arquiteto de Sistemas", periodo: "2005–2008", cor: "#e08a1e", icone: "cartao" },
-        { empresa: "Cielo", cargo: "Coordenador de Arquitetura de TI", periodo: "2008–2011", cor: "#1f9e89", icone: "pagamento" },
-        { empresa: "AEA Brasil", cargo: "Fundador e Presidente", periodo: "2010 – hoje", cor: "#7b4bb8", icone: "comunidade" },
-        { empresa: "PUC-SP", cargo: "Professor de Arquitetura Corporativa", periodo: "2011–2014", cor: "#d4458f", icone: "formatura" },
-        { empresa: "TIM Intelig", cargo: "Gerente de Arquitetura de Nuvem", periodo: "2011–2013", cor: "#3a8f3a", icone: "nuvem" },
-        { empresa: "The Open Group", cargo: "Country Manager Brasil, Colômbia e Peru", periodo: "2012 – hoje", cor: "#b8912f", icone: "globo" },
-        { empresa: "FIAP", cargo: "Professor de Arquitetura Corporativa", periodo: "2022 – hoje", cor: "#2a4d8f", icone: "aula" }
-      ]
-    },
-    {
       titulo: "Livros",
       itens: [
         { nome: "Da arquitetura ao prompt", detalhe: "Trabalho em progresso", link: "" },

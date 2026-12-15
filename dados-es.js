@@ -30,21 +30,6 @@ window.DADOS = {
       ]
     },
     {
-      titulo: "Trayectoria",
-      subtitulo: "26 años en tecnología y arquitectura empresarial",
-      crachas: [ // em ordem cronológica; cor = cor do cordão; icone = desenho no lugar da foto (ver app.js)
-        { empresa: "Conectiva", cargo: "Analista de Sistemas", periodo: "2000–2001", cor: "#2f6fb3", icone: "codigo" },
-        { empresa: "Unibanco", cargo: "Arquitecto Técnico", periodo: "2002–2005", cor: "#c0392b", icone: "banco" },
-        { empresa: "Orbitall", cargo: "Arquitecto de Sistemas", periodo: "2005–2008", cor: "#e08a1e", icone: "cartao" },
-        { empresa: "Cielo", cargo: "Coordinador de Arquitectura de TI", periodo: "2008–2011", cor: "#1f9e89", icone: "pagamento" },
-        { empresa: "AEA Brasil", cargo: "Fundador y Presidente", periodo: "2010 – hoy", cor: "#7b4bb8", icone: "comunidade" },
-        { empresa: "PUC-SP", cargo: "Profesor de Arquitectura Empresarial", periodo: "2011–2014", cor: "#d4458f", icone: "formatura" },
-        { empresa: "TIM Intelig", cargo: "Gerente de Arquitectura de Nube", periodo: "2011–2013", cor: "#3a8f3a", icone: "nuvem" },
-        { empresa: "The Open Group", cargo: "Country Manager Brasil, Colombia y Perú", periodo: "2012 – hoy", cor: "#b8912f", icone: "globo" },
-        { empresa: "FIAP", cargo: "Profesor de Arquitectura Empresarial", periodo: "2022 – hoy", cor: "#2a4d8f", icone: "aula" }
-      ]
-    },
-    {
       titulo: "Libros",
       itens: [
         { nome: "Da arquitetura ao prompt", detalhe: "En preparación (en portugués)", link: "" },
