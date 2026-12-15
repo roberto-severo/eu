@@ -126,6 +126,70 @@ section+section{margin-top:2rem}
 @media (max-width:520px){.cracha{--col:2}}
 @media print{.trajetoria{display:none}} /* no PDF o currículo fica em 2 páginas, sem os crachás */
 
+/* ---------- infográficos (só na tela; no PDF vale o texto) ---------- */
+.so-impressao{display:none}
+.ig-sub{font-size:1.05rem;font-weight:700;color:var(--suave);margin:-.4rem 0 1.4rem}
+.ig-texto{font-size:1.08rem;line-height:1.6;margin:-.2rem 0 1.4rem;max-width:52rem}
+.ig-curto{font-size:1rem;margin:-.3rem 0 1.2rem}
+.ig-faixa{padding:clamp(1.4rem,3.5vw,2.4rem) clamp(1.4rem,4vw,3rem);border-bottom:1px solid var(--linha);background:#fff}
+.ig-faixa.fim{border-bottom:0;border-top:1px solid var(--linha);background:linear-gradient(180deg,#f7f2e8,#fbf8f2)}
+/* linha do tempo */
+.tl{position:relative;padding-top:1.5rem}
+.tl-eixo{position:absolute;left:var(--rot);right:0;top:0;bottom:0}
+.tl-ano{position:absolute;top:0;font-size:.8rem;font-weight:700;color:var(--suave);transform:translateX(-50%)}
+.tl-grade{position:absolute;top:1.35rem;bottom:0;width:1px;background:var(--linha)}
+.tl{--rot:11rem}
+.tl-linha{display:grid;grid-template-columns:var(--rot) 1fr;align-items:center;min-height:3.4rem;border-top:1px dashed var(--linha);position:relative}
+.tl-setor{font-weight:800;font-size:.98rem;color:var(--noite);display:flex;gap:.55rem;align-items:center;padding-right:.6rem;line-height:1.2}
+.tl-setor i{width:.75rem;height:.75rem;border-radius:3px;background:var(--c);flex:none}
+.tl-trilho{position:relative;height:3.4rem}
+.tl-barra{position:absolute;top:.85rem;height:1.75rem;border-radius:7px;background:var(--c);color:#fff;font-size:.82rem;font-weight:800;display:flex;align-items:center;padding:0 .5rem;white-space:nowrap;overflow:hidden;box-shadow:inset 0 -3px 0 rgba(0,0,0,.15)}
+.tl-barra.hoje{border-radius:7px 0 0 7px;background:linear-gradient(90deg,var(--c) 85%,color-mix(in srgb,var(--c) 30%,transparent))}
+.tl-fora{position:absolute;top:1.15rem;font-size:.85rem;font-weight:800;color:var(--noite);white-space:nowrap}
+.tl-det{display:none}
+/* barras */
+.ig-bar{display:grid;grid-template-columns:16rem 1fr 4.6rem;align-items:center;gap:.9rem;margin:.7rem 0}
+.ig-bar b{font-size:1rem;color:var(--noite);display:block;line-height:1.25}
+.ig-bar small{display:block;font-size:.82rem;font-weight:600;color:var(--suave)}
+.ig-bar .t{height:1.35rem;background:#ece5d6;border-radius:999px;overflow:hidden}
+.ig-bar .t span{display:block;height:100%;border-radius:999px;background:linear-gradient(90deg,var(--ouro),#b07f2c)}
+.ig-bar em{font-style:normal;font-weight:800;font-size:1rem;color:var(--noite);text-align:right}
+.ig-tags{margin-top:1.3rem}
+/* selos */
+.selos{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem .8rem}
+.selo{text-align:center}
+.disco{width:6.2rem;height:6.2rem;margin:0 auto .65rem;border-radius:50%;background:radial-gradient(circle at 35% 30%,rgba(255,255,255,.3),transparent 60%),var(--c);display:grid;place-items:center;box-shadow:0 0 0 4px #fff,0 0 0 6px var(--c),0 6px 14px rgba(0,0,0,.18)}
+.disco b{font-family:var(--serifa);color:#fff;font-size:1.25rem;line-height:1.05}
+.disco b small{display:block;font-family:var(--sem);font-size:.55rem;letter-spacing:.1em;font-weight:800;margin-top:.2rem;opacity:.92}
+.selo strong{display:block;font-size:.95rem;color:var(--noite);line-height:1.25}
+.selo span{font-size:.85rem;font-weight:600;color:var(--suave)}
+/* livros e palestras */
+.ig-h3{font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;color:var(--suave);margin:0 0 .7rem;display:flex;gap:.45rem;align-items:center}
+.ig-h3 svg{width:1.2rem;height:1.2rem;fill:none;stroke:var(--ouro);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.capas{display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;margin-bottom:1.4rem}
+.capa{aspect-ratio:.68;border-radius:3px 8px 8px 3px;padding:.6rem .5rem;color:#fff;display:flex;flex-direction:column;justify-content:space-between;background:linear-gradient(90deg,rgba(0,0,0,.25) 0 5px,transparent 5px),var(--c);box-shadow:0 6px 14px rgba(13,27,42,.22)}
+.capa b{font-family:var(--serifa);font-size:.92rem;line-height:1.12}
+.capa span{font-size:.68rem;font-weight:700;opacity:.92;line-height:1.2}
+.capa .wip{align-self:flex-start;background:rgba(255,255,255,.22);padding:.1rem .4rem;border-radius:999px;font-size:.62rem}
+.pals{list-style:none;display:grid;gap:.55rem}
+.pals li{background:#fff;border:1px solid var(--linha);border-left:4px solid var(--ouro);border-radius:9px;padding:.55rem .7rem}
+.pals b{display:block;font-size:.93rem;color:var(--noite);line-height:1.25}
+.pals span{font-size:.8rem;font-weight:700;color:var(--suave)}
+@media (max-width:760px){
+  .tl{--rot:0px}
+  .tl-linha{grid-template-columns:1fr;padding:.6rem 0 .5rem}
+  .tl-trilho{height:2rem}
+  .tl-barra{top:.25rem;height:1.4rem;font-size:0;padding:0}
+  .tl-fora{display:none}
+  .tl-det{display:block;font-size:.85rem;font-weight:600;color:var(--suave);line-height:1.35}
+  .tl-ano:nth-of-type(4n+3){display:none}
+  .tl-ano:first-of-type{transform:none}
+  .ig-bar{grid-template-columns:1fr 4.8rem;gap:.3rem .7rem}
+  .ig-bar>div:first-child{grid-column:1/-1}
+}
+@media screen{.lateral>section.so-impressao:first-child+section{margin-top:0}.lateral>.destaque+section.ig{margin-top:2rem}}
+@media print{.ig,.so-tela{display:none!important}.so-impressao{display:block}}
+
 /* ---------- impressão / PDF ---------- */
 @page{size:A4;margin:10mm}
 @media print{
@@ -177,6 +241,12 @@ section+section{margin-top:2rem}
     <div class="num"><strong>3</strong><span>countries led: Brazil, Colombia and Peru</span></div>
     <div class="num"><strong>10<i>+</i></strong><span>events a year since 2012, with a lean team</span></div>
   </div>
+
+  <section class="ig ig-faixa" aria-label="Career by sector">
+    <h2>Career by sector</h2>
+    <p class="ig-sub">26 years, from 2000 to today</p>
+    <div class="tl"><div class="tl-eixo"><span class="tl-ano" style="left:0.00%">2000</span><span class="tl-grade" style="left:0.00%"></span><span class="tl-ano" style="left:7.42%">2002</span><span class="tl-grade" style="left:7.42%"></span><span class="tl-ano" style="left:14.84%">2004</span><span class="tl-grade" style="left:14.84%"></span><span class="tl-ano" style="left:22.26%">2006</span><span class="tl-grade" style="left:22.26%"></span><span class="tl-ano" style="left:29.68%">2008</span><span class="tl-grade" style="left:29.68%"></span><span class="tl-ano" style="left:37.11%">2010</span><span class="tl-grade" style="left:37.11%"></span><span class="tl-ano" style="left:44.53%">2012</span><span class="tl-grade" style="left:44.53%"></span><span class="tl-ano" style="left:51.95%">2014</span><span class="tl-grade" style="left:51.95%"></span><span class="tl-ano" style="left:59.37%">2016</span><span class="tl-grade" style="left:59.37%"></span><span class="tl-ano" style="left:66.79%">2018</span><span class="tl-grade" style="left:66.79%"></span><span class="tl-ano" style="left:74.21%">2020</span><span class="tl-grade" style="left:74.21%"></span><span class="tl-ano" style="left:81.63%">2022</span><span class="tl-grade" style="left:81.63%"></span><span class="tl-ano" style="left:89.05%">2024</span><span class="tl-grade" style="left:89.05%"></span><span class="tl-ano" style="left:96.47%">2026</span><span class="tl-grade" style="left:96.47%"></span></div><div class="tl-linha" style="--c:#2f6fb3"><div class="tl-setor"><i></i>Technology & software</div><div class="tl-trilho"><span class="tl-barra" style="left:0.00%;width:calc(7.42% - 0.00%)"></span><span class="tl-fora" style="left:calc(7.42% + 6px)">Conectiva</span></div><div class="tl-det">Conectiva 2000–2001</div></div><div class="tl-linha" style="--c:#c0392b"><div class="tl-setor"><i></i>Banking & payments</div><div class="tl-trilho"><span class="tl-barra" style="left:7.42%;width:calc(18.55% - 7.42%)">Unibanco</span><span class="tl-barra" style="left:18.55%;width:calc(29.68% - 18.55%)">Orbitall</span><span class="tl-barra" style="left:29.68%;width:calc(44.16% - 29.68%)">Cielo</span></div><div class="tl-det">Unibanco 2002–2005 · Orbitall 2005–2008 · Cielo 2008–2011</div></div><div class="tl-linha" style="--c:#3a8f3a"><div class="tl-setor"><i></i>Telecom</div><div class="tl-trilho"><span class="tl-barra" style="left:40.82%;width:calc(51.58% - 40.82%)"></span><span class="tl-fora" style="left:calc(51.58% + 6px)">TIM Intelig</span></div><div class="tl-det">TIM Intelig 2011–2013</div></div><div class="tl-linha" style="--c:#b8912f"><div class="tl-setor"><i></i>Open standards</div><div class="tl-trilho"><span class="tl-barra hoje" style="left:44.53%;width:calc(100.00% - 44.53%)">The Open Group</span></div><div class="tl-det">The Open Group 2012–present</div></div><div class="tl-linha" style="--c:#7b4bb8"><div class="tl-setor"><i></i>Communities</div><div class="tl-trilho"><span class="tl-barra hoje" style="left:37.11%;width:calc(100.00% - 37.11%)">AEA Brasil</span></div><div class="tl-det">AEA Brasil 2010–present</div></div><div class="tl-linha" style="--c:#d4458f"><div class="tl-setor"><i></i>Education</div><div class="tl-trilho"><span class="tl-barra" style="left:40.82%;width:calc(55.29% - 40.82%)">PUC-SP</span><span class="tl-barra hoje" style="left:81.63%;width:calc(100.00% - 81.63%)">FIAP</span></div><div class="tl-det">PUC-SP 2011–2014 · FIAP 2022–present</div></div></div>
+  </section>
 
   <div class="corpo">
     <div class="principal">
@@ -253,7 +323,7 @@ section+section{margin-top:2rem}
     </div>
 
     <aside class="lateral">
-      <section>
+      <section class="so-impressao">
         <h2>Where I add value</h2>
         <div class="tags">
           <span class="tag ia">Generative AI & LLMs</span>
@@ -270,7 +340,13 @@ section+section{margin-top:2rem}
         </div>
       </section>
 
-      <section>
+      <section class="ig">
+        <h2>Education and certifications</h2>
+        <p class="ig-texto ig-curto">Certified in architecture (TOGAF®, PEAF) and project management (PMP), with studies in Business Administration at Ibmec.</p>
+        <div class="selos"><div class="selo" style="--c:#b8912f"><div class="disco"><b>TOGAF<small>CERTIFIED</small></b></div><strong>TOGAF®</strong><span>The Open Group</span></div><div class="selo" style="--c:#2a4d8f"><div class="disco"><b>PMP<small>CERTIFIED</small></b></div><strong>PMP</strong><span>PMI</span></div><div class="selo" style="--c:#1f9e89"><div class="disco"><b>PEAF<small>TRAINER</small></b></div><strong>PEAF Trainer / Consultant</strong><span>Pragmatic EA · 2011</span></div><div class="selo" style="--c:#c0392b"><div class="disco"><b>Ibmec<small>BUSINESS ADMIN.</small></b></div><strong>Business Administration</strong><span>Ibmec · 2002–2004</span></div></div>
+      </section>
+
+      <section class="so-impressao">
         <h2>Education</h2>
         <ul class="lista">
           <!-- Hidden for now: <li><b>Computer Science</b><span>Bachelor's degree · Unicamp · 1987–1993</span></li> -->
@@ -278,7 +354,7 @@ section+section{margin-top:2rem}
         </ul>
       </section>
 
-      <section>
+      <section class="so-impressao">
         <h2>Certifications</h2>
         <ul class="lista">
           <li><b>PMP</b><span>PMI</span></li>
@@ -296,13 +372,39 @@ section+section{margin-top:2rem}
         </ul>
       </section>
 
-      <div class="destaque">
+      <div class="destaque so-impressao">
         <small>Coming soon</small>
         <p>Arquitetura Corporativa e IA</p><span>(Enterprise Architecture and AI)</span>
         <span>Book, expected in 2027</span>
       </div>
+
+      <section class="ig">
+        <h2>Books and talks</h2>
+        <p class="ig-texto ig-curto">Besides teaching, I write and speak in several countries.</p>
+        <p class="ig-h3"><svg viewBox="0 0 24 24"><path d="M4 4.5h6a2 2 0 0 1 2 2V20a1.6 1.6 0 0 0-1.6-1.6H4z"/><path d="M20 4.5h-6a2 2 0 0 0-2 2V20a1.6 1.6 0 0 1 1.6-1.6H20z"/></svg>Books</p>
+        <div class="capas"><div class="capa" style="--c:#14263b"><span class="wip">in progress</span><b>Da arquitetura ao prompt</b><span>Roberto Severo</span></div><div class="capa" style="--c:#7b4bb8"><span class="wip">in progress</span><b>Eu, Robô: uma análise atual</b><span>Roberto Severo</span></div><div class="capa" style="--c:#2f6fb3"><span>2002</span><b>Editor VI: Guia do Usuário</b><span>Novatec Editora</span></div></div>
+        <p class="ig-h3"><svg viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21M8.5 21h7"/></svg>Selected talks</p>
+        <ul class="pals"><li><b>Enterprise Architecture: how to initiate this journey</b><span>London · 2010</span></li><li><b>Taking Strategy to the Clouds</b><span>San Francisco · 2011</span></li><li><b>The Role of an Architect</b><span>Bradesco · São Paulo · 2026</span></li></ul>
+      </section>
     </aside>
   </div>
+
+  <section class="ig ig-faixa fim">
+    <h2>Where I add value</h2>
+    <p class="ig-texto">Over 26 years I have worked in banking and payments, telecom, open standards and education. The bars show how long I have worked in each area, counted from the dates of the roles above.</p>
+    <div class="ig-bar"><div><b>IT and enterprise architecture</b><small>since 2002 (Unibanco)</small></div><div class="t"><span style="width:92.3%"></span></div><em>24 years</em></div><div class="ig-bar"><div><b>Team and operations leadership</b><small>since 2008 (Cielo)</small></div><div class="t"><span style="width:69.2%"></span></div><em>18 years</em></div><div class="ig-bar"><div><b>Communities and events</b><small>since 2010 (AEA Brasil)</small></div><div class="t"><span style="width:61.5%"></span></div><em>16 years</em></div><div class="ig-bar"><div><b>Regional leadership (LATAM)</b><small>since 2012 (The Open Group)</small></div><div class="t"><span style="width:53.8%"></span></div><em>14 years</em></div><div class="ig-bar"><div><b>Banking and payments</b><small>2002–2011</small></div><div class="t"><span style="width:34.6%"></span></div><em>9 years</em></div><div class="ig-bar"><div><b>Teaching enterprise architecture</b><small>PUC-SP 2011–2014 + FIAP since 2022</small></div><div class="t"><span style="width:26.9%"></span></div><em>7 years</em></div>
+    <div class="tags ig-tags"><span class="tag ia">Generative AI & LLMs</span>
+          <span class="tag ia">Agents & RAG</span>
+          <span class="tag ia">AI governance</span>
+          <span class="tag">Enterprise architecture</span>
+          <span class="tag">TOGAF®</span>
+          <span class="tag">IT strategy</span>
+          <span class="tag">Digital transformation</span>
+          <span class="tag">Regional leadership (LATAM)</span>
+          <span class="tag">Partnerships & ecosystems</span>
+          <span class="tag">Events & communities</span>
+          <span class="tag">Teaching & communication</span></div>
+  </section>
 
   <footer class="rodape">
     <span>Updated December 2026</span>
