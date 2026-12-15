@@ -54,7 +54,24 @@
   (d.secoes || []).forEach(function (s) {
     var sec = el("section", "secao");
     sec.appendChild(el("h2", null, s.titulo));
+    if (s.subtitulo) sec.appendChild(el("p", "secao-sub", s.subtitulo));
     (s.texto || []).forEach(function (t) { sec.appendChild(el("p", "secao-texto", t)); });
+    if (s.crachas) {
+      var grade = el("div", "crachas");
+      s.crachas.forEach(function (c) {
+        var k = el("figure", "cracha");
+        k.style.setProperty("--cor", c.cor || "#1d1b18");
+        k.appendChild(el("span", "cordao"));
+        k.appendChild(el("span", "cracha-empresa", c.empresa));
+        if (d.foto) { var im = el("img", "cracha-foto"); im.src = d.foto; im.alt = ""; im.loading = "lazy"; k.appendChild(im); }
+        var cap = el("figcaption");
+        cap.appendChild(el("span", "cracha-cargo", c.cargo));
+        cap.appendChild(el("span", "cracha-periodo", c.periodo));
+        k.appendChild(cap);
+        grade.appendChild(k);
+      });
+      sec.appendChild(grade);
+    }
     if (!s.itens) { $("secoes").appendChild(sec); return; }
     var ul = el("ul");
     (s.itens || []).forEach(function (i) {
