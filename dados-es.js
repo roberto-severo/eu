@@ -32,7 +32,7 @@ window.DADOS = {
     {
       titulo: "Libros",
       itens: [
-        { nome: "Da arquitetura ao prompt", detalhe: "En preparación (en portugués)", link: "" },
+        { nome: "Dar arquitetura ao prompt", detalhe: "En preparación (en portugués)", link: "" },
         { nome: "Eu, Robô: uma análise atual", detalhe: "En preparación (en portugués)", link: "" },
         { nome: "Editor VI: Guia do Usuário", detalhe: "2002 · Novatec Editora (en portugués)", link: "" }
       ]
