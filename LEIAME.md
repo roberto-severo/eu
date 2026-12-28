@@ -9,8 +9,13 @@ Página pessoal e profissional do Roberto, publicada em rsevero.com/eu.
 - `index_es.html` + `dados-es.js`: versão em espanhol, com o conteúdo em `dados-es.js`. Cada versão tem botões no topo que levam às outras duas.
 - `cv_pt.html`, `cv_en.html` e `cv_es.html`: currículo resumido em português, inglês e espanhol, para enviar a contratantes. Cada um é um arquivo único (foto embutida), com botões para as outras línguas e para salvar em PDF.
 - `app.js`: monta a página a partir dos dados.
+- `gerar-html.js`: grava nos três `index*.html` o mesmo texto dos `dados*.js`, para quem lê a página sem JavaScript (buscadores e IAs). Rode `node gerar-html.js` depois de mudar qualquer `dados*.js`.
 - `estilo.css`: o visual.
 - `foto.jpg`: sua foto. Se não existir, a página mostra as iniciais.
+
+## Botão "Veja o que o Roberto pode agregar à sua empresa"
+
+O visitante digita o site da empresa e escolhe a IA (ChatGPT, Claude ou Grok), que abre com o pedido pronto. Os textos e o pedido ficam em `agregar`, dentro de cada `dados*.js`. No pedido, `{EMPRESA}`, `{PAGINA}` e `{CV}` são trocados pelos endereços. O site não guarda o que foi digitado.
 
 ## Publicar
 
@@ -23,4 +28,4 @@ Suba todos os arquivos para a pasta `/eu` da hospedagem. Todos ficam no mesmo di
 
 ## Cache
 
-O `index.html`, o `index_en.html` e o `index_es.html` chamam `estilo.css`, `app.js` e `dados*.js` com `?v=0.30` no final. A cada versão nova esse número muda, para o navegador não usar arquivos antigos guardados.
+O `index.html`, o `index_en.html` e o `index_es.html` chamam `estilo.css`, `app.js` e `dados*.js` com `?v=0.31` no final. A cada versão nova esse número muda, para o navegador não usar arquivos antigos guardados.

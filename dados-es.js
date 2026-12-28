@@ -14,6 +14,31 @@ window.DADOS = {
     "Arquitecto empresarial de pura cepa (certificado TOGAF®) y defensor convencido de los estándares abiertos: creo que el futuro está en estándares creados a partir de las necesidades del mercado, que envejecen menos y ayudan a las empresas a conectar la estrategia con la ejecución.",
     "Desde 2012 represento a The Open Group, la casa de TOGAF®, ArchiMate® e incluso UNIX®, en Brasil, Colombia y Perú. Doy clases, dicto conferencias en varios países y, en mis ratos libres, escribo sobre el universo y todo lo demás. Prefiero las buenas preguntas a las respuestas hechas."
   ],
+  agregar: { // botão "o que o Roberto pode agregar": pergunta o site da empresa e abre a IA com o pedido pronto
+    chamada: "Vea lo que Roberto puede aportar a su empresa",
+    pergunta: "Escriba el sitio web de su empresa",
+    exemplo: "suempresa.com",
+    analisar: "Analizar con:",
+    aviso: "La IA lee el sitio de su empresa y mi perfil y muestra dónde puedo ayudar. La dirección va directo a la IA que usted elija; este sitio no guarda nada.",
+    erro: "Revise la dirección. Ejemplo: suempresa.com",
+    pagina: "https://rsevero.com/eu/index_es.html",
+    cv: "https://rsevero.com/eu/cv_es.html",
+    prompt: [
+      "Usa la búsqueda web para abrir y leer estas tres direcciones antes de responder:",
+      "1) Sitio de mi empresa: {EMPRESA}",
+      "2) Página personal de Roberto Severo: {PAGINA}",
+      "3) Currículum de Roberto Severo: {CV}",
+      "",
+      "Con base en lo que leíste, responde en español, de forma directa, para quien decide en la empresa:",
+      "1) Resume en dos frases qué hace mi empresa y en qué sector actúa.",
+      "2) Señala de 3 a 5 formas concretas en que Roberto puede aportarle valor. En cada una, conecta un hecho del sitio de la empresa con una experiencia de su perfil o currículum.",
+      "3) Sugiere un primer paso pequeño y práctico, como una conferencia, un taller o un diagnóstico.",
+      "4) Di con franqueza dónde su perfil no encaja o qué falta saber.",
+      "5) Termina con 3 buenas preguntas para la primera conversación y su contacto: contato@rsevero.com.",
+      "",
+      "No inventes nada sobre la empresa ni sobre Roberto. Si no puedes abrir alguna de las direcciones, di cuál y pídeme la información que falta."
+    ]
+  },
   curriculo: { texto: "Currículum", link: "cv_es.html" }, // botón para el currículum
   contatos: [
     { tipo: "email",    texto: "contato@rsevero.com",           link: "mailto:contato@rsevero.com" },
