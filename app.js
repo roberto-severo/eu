@@ -11,11 +11,64 @@
     site: '<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M3 12h18M12 3c3 3.2 3 14.8 0 18M12 3c-3 3.2-3 14.8 0 18" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>'
   };
 
+  // O HTML já traz o texto pronto (para buscadores e IAs); aqui ele é limpo e montado de novo
+  ["bio", "contatos", "secoes"].forEach(function (id) { $(id).textContent = ""; });
+
   document.title = d.nome || document.title;
   $("nome").textContent = d.nome || "";
   $("titulo").textContent = d.titulo || "";
   $("local").textContent = d.local || "";
   (d.bio || []).forEach(function (p) { $("bio").appendChild(el("p", null, p)); });
+
+  // Botão "o que o Roberto pode agregar": pede o site da empresa e abre a IA escolhida com o pedido pronto
+  if (d.agregar) (function (g) {
+    var IAS = [["ChatGPT", "https://chatgpt.com/?hints=search&q="], ["Claude", "https://claude.ai/new?q="], ["Grok", "https://grok.com/?q="]];
+    var box = $("agregar");
+    var abre = el("button", "agregar-botao", g.chamada); abre.type = "button";
+    abre.setAttribute("aria-expanded", "false"); abre.setAttribute("aria-controls", "agregar-form");
+    var form = el("form", "agregar-form"); form.id = "agregar-form"; form.hidden = true; form.noValidate = true;
+    var rot = el("label", null, g.pergunta); rot.htmlFor = "agregar-site";
+    var campo = el("input"); campo.id = "agregar-site"; campo.type = "text"; campo.inputMode = "url"; campo.autocomplete = "url";
+    campo.autocapitalize = "none"; campo.spellcheck = false; campo.placeholder = g.exemplo; campo.maxLength = 200;
+    campo.setAttribute("aria-describedby", "agregar-erro");
+    var erro = el("p", "agregar-erro"); erro.id = "agregar-erro"; erro.setAttribute("role", "alert");
+    var linha = el("div", "agregar-ias"); linha.appendChild(el("span", null, g.analisar));
+
+    // Só aceita um endereço de site de verdade; devolve "" se não for
+    function site() {
+      var t = campo.value.trim();
+      if (!t || /\s/.test(t)) return "";
+      try {
+        var u = new URL(/^https?:\/\//i.test(t) ? t : "https://" + t);
+        if (u.username || !/^([a-z0-9-]+\.)+[a-z][a-z0-9-]+$/i.test(u.hostname)) return "";
+        return u.origin + (u.pathname === "/" ? "" : u.pathname);
+      } catch (e) { return ""; }
+    }
+    function pedido(s) {
+      return g.prompt.join("\n").replace("{EMPRESA}", function () { return s; }).replace("{PAGINA}", g.pagina).replace("{CV}", g.cv);
+    }
+    var links = IAS.map(function (ia, i) {
+      var a = el("a", "agregar-ia" + (i ? "" : " principal"), ia[0]);
+      a.href = ia[1]; a.target = "_blank"; a.rel = "noopener";
+      a.addEventListener("click", function (ev) {
+        var s = site();
+        erro.textContent = s ? "" : g.erro;
+        campo.setAttribute("aria-invalid", s ? "false" : "true");
+        if (!s) { ev.preventDefault(); campo.focus(); return; }
+        a.href = ia[1] + encodeURIComponent(pedido(s));
+      });
+      linha.appendChild(a); return a;
+    });
+    campo.addEventListener("input", function () { erro.textContent = ""; campo.removeAttribute("aria-invalid"); });
+    form.addEventListener("submit", function (ev) { ev.preventDefault(); links[0].click(); });
+    abre.addEventListener("click", function () {
+      form.hidden = !form.hidden;
+      abre.setAttribute("aria-expanded", String(!form.hidden));
+      if (!form.hidden) campo.focus();
+    });
+    [rot, campo, erro, linha, el("p", "agregar-aviso", g.aviso)].forEach(function (x) { form.appendChild(x); });
+    box.appendChild(abre); box.appendChild(form);
+  })(d.agregar); else $("agregar").remove();
 
   if (d.fundo) $("fundo").style.backgroundImage = "url('" + d.fundo + "')";
 
