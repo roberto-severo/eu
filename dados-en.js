@@ -15,6 +15,31 @@ window.DADOS = {
     "A card-carrying enterprise architect (TOGAF® certified) and a firm believer in open standards: I think the future belongs to standards built from real market needs, which age better and help companies connect strategy to execution.",
     "Since 2012 I have represented The Open Group, home of TOGAF®, ArchiMate® and even UNIX®, in Brazil, Colombia and Peru. I teach, give talks in several countries and, in my spare time, write about the universe and everything. I'd rather have good questions than ready-made answers."
   ],
+  agregar: { // botão "o que o Roberto pode agregar": pergunta o site da empresa e abre a IA com o pedido pronto
+    chamada: "See what Roberto can bring to your company",
+    pergunta: "Enter your company's website",
+    exemplo: "yourcompany.com",
+    analisar: "Analyze with:",
+    aviso: "The AI reads your company's website and my profile and shows where I can help. The address goes straight to the AI you choose; this site stores nothing.",
+    erro: "Please check the address. Example: yourcompany.com",
+    pagina: "https://rsevero.com/eu/index_en.html",
+    cv: "https://rsevero.com/eu/cv_en.html",
+    prompt: [
+      "Use web search to open and read these three addresses before answering:",
+      "1) My company's website: {EMPRESA}",
+      "2) Roberto Severo's personal page: {PAGINA}",
+      "3) Roberto Severo's résumé: {CV}",
+      "",
+      "Based on what you read, answer in English, in a direct tone, for a decision maker at the company:",
+      "1) Summarize in two sentences what my company does and its industry.",
+      "2) Point out 3 to 5 concrete ways Roberto can add value to it. In each one, connect a fact from the company's website to an experience in his profile or résumé.",
+      "3) Suggest a small, practical first step, such as a talk, a workshop or an assessment.",
+      "4) Say frankly where his profile does not fit or what is still unknown.",
+      "5) End with 3 good questions for a first conversation and his contact: contato@rsevero.com.",
+      "",
+      "Do not make up anything about the company or about Roberto. If you cannot open one of the addresses, say which one and ask me for the missing information."
+    ]
+  },
   curriculo: { texto: "Résumé", link: "cv_en.html" }, // botão para o currículo
   contatos: [
     { tipo: "email",    texto: "contato@rsevero.com",           link: "mailto:contato@rsevero.com" },

@@ -69,3 +69,28 @@ footer { margin-top: 1.2rem; font-size: .98rem; font-weight: 600; color: var(--s
   .topo { flex-direction: column; align-items: flex-start; margin-top: -5.5rem; }
   .avatar { width: 128px; height: 128px; }
 }
+
+/* Botão "o que o Roberto pode agregar à sua empresa" */
+.agregar { margin-top: 1.4rem; text-shadow: none; }
+.agregar-botao { width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 1rem; text-align: left; cursor: pointer;
+                 font: 700 1.25rem/1.3 var(--sem); color: #fff; background: var(--acento); border: 0; border-radius: 14px; padding: 1.05rem 1.3rem;
+                 box-shadow: 0 6px 18px rgba(168, 72, 31, .35); transition: background .2s; }
+.agregar-botao::after { content: ""; flex: none; width: .6rem; height: .6rem; border: solid #fff; border-width: 0 3px 3px 0; transform: rotate(45deg) translate(-2px, -2px); transition: transform .2s; }
+.agregar-botao[aria-expanded="true"] { border-radius: 14px 14px 0 0; }
+.agregar-botao[aria-expanded="true"]::after { transform: rotate(-135deg) translate(-2px, -2px); }
+.agregar-botao:hover { background: #8a3917; }
+.agregar-botao:focus-visible, .agregar-ia:focus-visible { outline: 3px solid var(--tinta); outline-offset: 3px; }
+.agregar-form { background: #fff; border-radius: 0 0 14px 14px; padding: 1.1rem 1.3rem 1.2rem; }
+.agregar-form label { display: block; font-size: 1.12rem; font-weight: 700; margin-bottom: .45rem; }
+.agregar-form input { width: 100%; font: 600 1.15rem/1.3 var(--sem); color: var(--tinta); background: #fff; border: 2px solid var(--tinta); border-radius: 10px; padding: .75rem .9rem; }
+.agregar-form input::placeholder { color: #77706a; font-weight: 400; }
+.agregar-form input:focus { outline: 3px solid rgba(168, 72, 31, .4); border-color: var(--acento); }
+.agregar-erro { color: #a3160f; font-weight: 700; font-size: 1rem; margin-top: .4rem; }
+.agregar-erro:empty { display: none; }
+.agregar-ias { display: flex; flex-wrap: wrap; align-items: center; gap: .45rem; margin-top: .9rem; }
+.agregar-ias span { flex-basis: 100%; font-weight: 700; }
+.agregar-ia { text-decoration: none; font-weight: 700; font-size: 1.02rem; flex: 1 1 auto; text-align: center; padding: .6rem .5rem; border-radius: 999px; border: 2px solid var(--tinta); }
+.agregar-ia:hover { background: var(--tinta); color: #fff; }
+.agregar-ia.principal { background: var(--tinta); color: #fff; }
+.agregar-ia.principal:hover { background: var(--acento); border-color: var(--acento); }
+.agregar-aviso { margin-top: .9rem; font-size: .95rem; line-height: 1.45; color: var(--suave); }
