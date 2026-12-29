@@ -15,6 +15,7 @@ window.DADOS = {
     "A card-carrying enterprise architect (TOGAF® certified) and a firm believer in open standards: I think the future belongs to standards built from real market needs, which age better and help companies connect strategy to execution.",
     "Since 2012 I have represented The Open Group, home of TOGAF®, ArchiMate® and even UNIX®, in Brazil, Colombia and Peru. I teach, give talks in several countries and, in my spare time, write about the universe and everything. I'd rather have good questions than ready-made answers."
   ],
+  destaque: { rotulo: "Highlight 2027", titulo: "A new Brazilian Linux distribution", texto: "In 2027, I am leading the initiative to create a new Linux distribution made in Brazil." }, // caixa de destaque logo abaixo da bio
   agregar: { // botão "o que o Roberto pode agregar": pergunta o site da empresa e abre a IA com o pedido pronto
     chamada: "See what Roberto can bring to your company",
     pergunta: "Enter your company's website",
