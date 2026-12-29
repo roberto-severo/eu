@@ -58,7 +58,7 @@ window.DADOS = {
     {
       titulo: "Livros",
       itens: [
-        { nome: "Dar arquitetura ao prompt", detalhe: "Trabalho em progresso", link: "" },
+        { nome: "Da Arquitetura ao Prompt", detalhe: "Trabalho em progresso", link: "" },
         { nome: "Eu, Robô: uma análise atual", detalhe: "Trabalho em progresso", link: "" },
         { nome: "Editor VI: Guia do Usuário", detalhe: "2002 · Novatec Editora", link: "" }
       ]
