@@ -34,6 +34,13 @@ h1 { font-family: var(--serifa); font-weight: 700; font-size: clamp(2.1rem, 4.2v
 .bio { margin-top: 1.4rem; font-size: 1.3rem; font-weight: 600; line-height: 1.55; }
 .bio p + p { margin-top: .8rem; }
 
+/* Caixa de destaque (ex.: nova distribuição Linux em 2027) */
+.destaque { margin-top: 1.4rem; padding: 1.1rem 1.3rem 1.2rem; border-radius: 16px; background: var(--tinta); color: #fff; text-shadow: none;
+            border-left: 7px solid var(--acento); box-shadow: 0 8px 24px rgba(0,0,0,.2); }
+.destaque small { display: inline-block; font-size: .9rem; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; color: #fff; background: var(--acento); padding: .2rem .65rem; border-radius: 999px; }
+.destaque strong { display: block; font-family: var(--serifa); font-size: 1.55rem; line-height: 1.2; margin: .55rem 0 .35rem; }
+.destaque p { font-size: 1.15rem; font-weight: 600; line-height: 1.5; }
+
 .contatos { list-style: none; margin: 1.5rem 0 1.4rem; display: grid; gap: .45rem; }
 .contatos a { display: inline-flex; align-items: center; gap: .7rem; text-decoration: none; font-size: 1.22rem; font-weight: 700; }
 .contatos a:hover { color: var(--acento); }

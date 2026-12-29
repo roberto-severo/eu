@@ -12,13 +12,18 @@
   };
 
   // O HTML já traz o texto pronto (para buscadores e IAs); aqui ele é limpo e montado de novo
-  ["bio", "contatos", "secoes"].forEach(function (id) { $(id).textContent = ""; });
+  ["bio", "destaque", "contatos", "secoes"].forEach(function (id) { $(id).textContent = ""; });
 
   document.title = d.nome || document.title;
   $("nome").textContent = d.nome || "";
   $("titulo").textContent = d.titulo || "";
   $("local").textContent = d.local || "";
   (d.bio || []).forEach(function (p) { $("bio").appendChild(el("p", null, p)); });
+  if (d.destaque) {
+    $("destaque").appendChild(el("small", null, d.destaque.rotulo));
+    $("destaque").appendChild(el("strong", null, d.destaque.titulo));
+    $("destaque").appendChild(el("p", null, d.destaque.texto));
+  } else { $("destaque").remove(); }
 
   // Botão "o que o Roberto pode agregar": pede o site da empresa e abre a IA escolhida com o pedido pronto
   if (d.agregar) (function (g) {
