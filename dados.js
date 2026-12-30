@@ -15,7 +15,7 @@ window.DADOS = {
     "Arquiteto corporativo de carteirinha (certificado TOGAF®) e defensor convicto dos padrões abertos: acredito que o futuro está em padrões criados a partir das necessidades do mercado, que envelhecem menos e ajudam as empresas a ligar a estratégia à execução.",
     "Desde 2012 represento o The Open Group, a casa do TOGAF®, do ArchiMate® e até do UNIX®, no Brasil, na Colômbia e no Peru. Dou aulas, faço palestras em vários países e, nas horas vagas, escrevo sobre o universo e tudo mais. Prefiro boas perguntas a respostas prontas."
   ],
-  destaque: { rotulo: "Destaque 2027", titulo: "Uma nova distribuição Linux brasileira", texto: "Em 2027, lidero a iniciativa de criação de uma nova distribuição Linux feita no Brasil." }, // caixa de destaque logo abaixo da bio
+  destaque: { rotulo: "Destaque 2027", titulo: "Fundador e líder de uma nova distribuição Linux brasileira", texto: "Sou fundador e líder da iniciativa de criação de uma nova distribuição Linux feita no Brasil, com lançamento em 2027." }, // caixa de destaque logo abaixo da bio
   agregar: { // botão "o que o Roberto pode agregar": pergunta o site da empresa e abre a IA com o pedido pronto
     chamada: "Veja o que o Roberto pode agregar à sua empresa",
     pergunta: "Digite o site da sua empresa",
